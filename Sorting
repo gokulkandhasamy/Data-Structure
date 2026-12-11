@@ -1,3 +1,16 @@
+//SORT USING METHODS:
+
+import java.util.Arrays;
+
+public class Shorting {
+    public static void main(String[] args) {
+        int[] arr = { 5, 6, 2, 8, 9, 4 };
+        Arrays.sort(arr);
+        System.out.print(Arrays.toString(arr));
+
+    }
+}
+_________________________________________________________________________________________________
 //BUBBLE SORT :
 
 import java.util.*;
